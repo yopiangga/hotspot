@@ -1,0 +1,7 @@
+# Dependency untuk hotspot.py (Mobile Hotspot API / WinRT)
+# hotspot_netsh.py tidak butuh package apa pun (hanya netsh bawaan Windows).
+winsdk>=1.0.0b10
+
+# Dependency untuk monitor.py (memantau aktivitas client).
+# Perlu juga install Npcap secara terpisah: https://npcap.com
+scapy>=2.5.0

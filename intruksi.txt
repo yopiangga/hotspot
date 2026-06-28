@@ -1,0 +1,1 @@
+buatkan python code untuk membuat hotsport di windows, yang terhubug ke internet agar bisa di gunakan oleh client

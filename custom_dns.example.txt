@@ -1,0 +1,20 @@
+# Contoh aturan Custom DNS untuk dns_server.py  (PRIORITAS TERTINGGI)
+# Format per baris:  "domain IP"  ATAU  "IP domain"  (urutan bebas, pisah spasi)
+# Baris diawali '#' = komentar.
+
+# Domain biasa -> IP (A record)
+a.com            192.168.0.1
+gateway.lokal    192.168.137.1
+
+# Urutan boleh dibalik (IP dulu)
+192.168.137.50   printer.lokal
+
+# Wildcard: semua subdomain ikut (mis. www.intranet.lokal, api.intranet.lokal)
+*.intranet.lokal 192.168.137.10
+
+# IPv6 (AAAA record)
+ipv6test.lokal   fd00::1
+
+# Banyak IP untuk satu domain (tulis di beberapa baris)
+multi.lokal      10.0.0.1
+multi.lokal      10.0.0.2

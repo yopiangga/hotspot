@@ -1,0 +1,8 @@
+# Contoh blocklist untuk dns_server.py
+# Satu domain per baris. Subdomain otomatis ikut terblokir.
+# Baris diawali '#' = komentar. Format "0.0.0.0 domain" juga didukung.
+
+# contoh:
+# doubleclick.net
+# ads.example.com
+# tracker.test
